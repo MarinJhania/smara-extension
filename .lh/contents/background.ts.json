@@ -1,0 +1,22 @@
+{
+    "sourceFile": "contents/background.ts",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 1,
+            "patches": [
+                {
+                    "date": 1777799914206,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1777800414492,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,18 +1,22 @@\n+/// <reference types=\"chrome\" />\r\n+\r\n chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {\r\n   if (message.tipo === \"ENVIAR_DATOS\") {\r\n+    console.log(\"📨 Recibido en background:\", message.payload)\r\n+\r\n     fetch(\"http://127.0.0.1/extension/registrar_actividad.php\", {\r\n       method: \"POST\",\r\n       headers: {\r\n         \"Content-Type\": \"application/json\"\r\n       },\r\n       body: JSON.stringify(message.payload)\r\n     })\r\n-      .then(res => res.text())\r\n-      .then(data => {\r\n-        console.log(\"💾 Respuesta BD:\", data)\r\n+      .then(async (res) => {\r\n+        const text = await res.text()\r\n+        console.log(\"💾 Respuesta BD:\", text)\r\n       })\r\n-      .catch(err => {\r\n-        console.error(\"❌ Error en background:\", err)\r\n+      .catch((err) => {\r\n+        console.error(\"❌ ERROR BACKEND:\", err)\r\n       })\r\n   }\r\n })\n\\ No newline at end of file\n"
+                }
+            ],
+            "date": 1777799914206,
+            "name": "Commit-0",
+            "content": "chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {\r\n  if (message.tipo === \"ENVIAR_DATOS\") {\r\n    fetch(\"http://127.0.0.1/extension/registrar_actividad.php\", {\r\n      method: \"POST\",\r\n      headers: {\r\n        \"Content-Type\": \"application/json\"\r\n      },\r\n      body: JSON.stringify(message.payload)\r\n    })\r\n      .then(res => res.text())\r\n      .then(data => {\r\n        console.log(\"💾 Respuesta BD:\", data)\r\n      })\r\n      .catch(err => {\r\n        console.error(\"❌ Error en background:\", err)\r\n      })\r\n  }\r\n})"
+        }
+    ]
+}

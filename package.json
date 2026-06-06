@@ -16,7 +16,7 @@
   },
   "devDependencies": {
     "@ianvs/prettier-plugin-sort-imports": "4.1.1",
-    "@types/chrome": "0.0.258",
+    "@types/chrome": "^0.0.258",
     "@types/node": "20.11.5",
     "@types/react": "18.2.48",
     "@types/react-dom": "18.2.18",
@@ -24,8 +24,17 @@
     "typescript": "5.3.3"
   },
   "manifest": {
+    "permissions": [
+      "storage"
+    ],
     "host_permissions": [
-      "https://*/*"
-    ]
+      "https://virtual.minatitlan.tecnm.mx/*",
+      "http://127.0.0.1/*",
+      "http://localhost/*",
+      "https://bfworrbehypwkcccuzmn.supabase.co/*"
+    ],
+    "content_security_policy": {
+      "extension_pages": "script-src 'self' http://127.0.0.1; object-src 'self';"
+    }
   }
 }

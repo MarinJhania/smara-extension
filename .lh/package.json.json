@@ -1,0 +1,26 @@
+{
+    "sourceFile": "package.json",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 2,
+            "patches": [
+                {
+                    "date": 1777779261432,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1780279472657,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -15,9 +15,9 @@\n     \"react-dom\": \"18.2.0\"\n   },\n   \"devDependencies\": {\n     \"@ianvs/prettier-plugin-sort-imports\": \"4.1.1\",\n-    \"@types/chrome\": \"0.0.258\",\n+    \"@types/chrome\": \"^0.0.258\",\n     \"@types/node\": \"20.11.5\",\n     \"@types/react\": \"18.2.48\",\n     \"@types/react-dom\": \"18.2.18\",\n     \"prettier\": \"3.2.4\",\n@@ -26,11 +26,12 @@\n   \"manifest\": {\n     \"host_permissions\": [\n       \"https://virtual.minatitlan.tecnm.mx/*\",\n       \"http://127.0.0.1/*\",\n-      \"http://localhost/*\"\n+      \"http://localhost/*\",\n+      \"https://bfworrbehypwkcccuzmn.supabase.co/*\"\n     ],\n     \"content_security_policy\": {\n       \"extension_pages\": \"script-src 'self' http://127.0.0.1; object-src 'self';\"\n     }\n\\ No newline at end of file\n   }\n-}\n+}\n"
+                },
+                {
+                    "date": 1780281545451,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -23,8 +23,11 @@\n     \"prettier\": \"3.2.4\",\n     \"typescript\": \"5.3.3\"\n   },\n   \"manifest\": {\n+    \"permissions\": [\n+      \"storage\"\n+    ],\n     \"host_permissions\": [\n       \"https://virtual.minatitlan.tecnm.mx/*\",\n       \"http://127.0.0.1/*\",\n       \"http://localhost/*\",\n@@ -33,5 +36,5 @@\n     \"content_security_policy\": {\n       \"extension_pages\": \"script-src 'self' http://127.0.0.1; object-src 'self';\"\n     }\n   }\n-}\n\\ No newline at end of file\n+}\n"
+                }
+            ],
+            "date": 1777779261432,
+            "name": "Commit-0",
+            "content": "{\n  \"name\": \"smara-extension\",\n  \"displayName\": \"Smara extension\",\n  \"version\": \"0.0.1\",\n  \"description\": \"Sistema de monitoreo de actividad y rendimiento académico para Moodle\",\n  \"author\": \"M@rin\",\n  \"scripts\": {\n    \"dev\": \"plasmo dev\",\n    \"build\": \"plasmo build\",\n    \"package\": \"plasmo package\"\n  },\n  \"dependencies\": {\n    \"plasmo\": \"0.90.5\",\n    \"react\": \"18.2.0\",\n    \"react-dom\": \"18.2.0\"\n  },\n  \"devDependencies\": {\n    \"@ianvs/prettier-plugin-sort-imports\": \"4.1.1\",\n    \"@types/chrome\": \"0.0.258\",\n    \"@types/node\": \"20.11.5\",\n    \"@types/react\": \"18.2.48\",\n    \"@types/react-dom\": \"18.2.18\",\n    \"prettier\": \"3.2.4\",\n    \"typescript\": \"5.3.3\"\n  },\n  \"manifest\": {\n    \"host_permissions\": [\n      \"https://virtual.minatitlan.tecnm.mx/*\",\n      \"http://127.0.0.1/*\",\n      \"http://localhost/*\"\n    ],\n    \"content_security_policy\": {\n      \"extension_pages\": \"script-src 'self' http://127.0.0.1; object-src 'self';\"\n    }\n  }\n}"
+        }
+    ]
+}
